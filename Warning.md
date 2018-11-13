@@ -1,6 +1,6 @@
 QntMap利用中に発生する警告メッセージについてまとめます。
 
-# Following variables are not detected by regular expressions, but by guessing which line contains them.
+# read_qnt_elemw.0_cnd(cnd, ...) で: Following variables are not detected by regular expressions, but by guessing which line contains them.
 
 `read_qnt()` 関数により定量分析結果を読み込む際、以下の警告が発生する場合があります。
 
