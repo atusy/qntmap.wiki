@@ -6,7 +6,7 @@ QntMapの使い方、 [FAQ](./FAQ) を貯めていきます(主に日本語)。
 QntMapはまだv1未満で開発途上です。
 予期せぬバグや突然の仕様変更があり得ます。
 
-意見・質問などは [Issues](./issues) にお願いします。
+意見・質問などは [Issues](/atusy/qntmap/issues) にお願いします。
 
 # QntMapのインストール・読み込み
 
