@@ -1,3 +1,7 @@
+# Error in mutate_impl(.data, dots) : Evaluation error: Unable to open file after 5 attempts (error 3)
+
+ファイル名やフォルダ名に日本語など2バイト文字を使わないようにして下さい。
+
 # サイズ 112.0 Mb のベクトルを割り当てることができません 
 
 メモリ (RAM) 不足によるエラーです。
