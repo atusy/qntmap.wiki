@@ -34,3 +34,9 @@
 1. [Error](./Error) から、対処法の結論の出た既報のエラーを確認して下さい。
 1. [Issues](/atusy/qntmap/issues) にて、対処法を検討されていないか確認して下さい。
 1. 未報であれば、 [Issues](/atusy/qntmap/issues) にご報告下さい。
+
+# 警告が出た
+
+1. [Warning](./Warning) から、対処法の結論の出た既報のエラーを確認して下さい。
+1. [Issues](/atusy/qntmap/issues) にて、対処法を検討されていないか確認して下さい。
+1. 未報であれば、 [Issues](/atusy/qntmap/issues) にご報告下さい。
