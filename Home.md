@@ -23,7 +23,10 @@ pacman::p_load("atusy/qntmap")
 ```
 
 
-## 常に最新版を使いたい
+## 常に最新版を使いたい場合
+
+以下のコマンドを用います。
+[Changelog](https://atusy.github.io/qntmap/news/index.html) を注視して下さい。
 
 ```r
 p_load_current_gh("atusy/qntmap")
