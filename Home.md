@@ -7,7 +7,7 @@ QntMapの使い方、 [FAQ](./FAQ) などを書き溜めます(主に日本語)�
 QntMapはまだv1未満で開発途上です。
 予期せぬバグや突然の仕様変更があり得ます。
 
-意見・質問などは [Issues](/atusy/qntmap/issues) にお願いします。
+意見・質問などは [Issues](/atusy/qntmap/issues) にお願いします (日本語可)。
 
 # QntMapのインストール・読み込み
 
