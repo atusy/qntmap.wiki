@@ -1,3 +1,15 @@
+# Error in file(con, "r") : cannot open the connection 
+
+必要なファイルが足りません。
+
+今のところ、
+
+`.qnt/.cnd/elemw.cnd`
+
+がない場合が報告されています。
+
+
+
 # Error in mutate_impl(.data, dots) : Evaluation error: Unable to open file after 5 attempts (error 3)
 
 ファイル名やフォルダ名に日本語など2バイト文字を使わないようにして下さい。
