@@ -1,5 +1,14 @@
 QntMap利用中に発生する警告メッセージについてまとめます。
 
+# lsfit(pkint[.tmp], map[.tmp], w[.tmp], intercept = FALSE) で: 3 missing values deleted
+
+点分析条件に登録した点の一部を飛ばして分析した際に発生します。
+`.qnt` ディレクトリ中の `.qnt` 形式のファイルをテキストエディタなどで開き、ダミーデータを埋める必要があります。
+
+[Issue](https://github.com/atusy/qntmap/issues/20) はこちら。
+
+対応予定あり。
+
 # read_qnt_elemw.0_cnd(cnd, ...) で: Following variables are not detected by regular expressions, but by guessing which line contains them.
 
 `read_qnt()` 関数により定量分析結果を読み込む際、以下の警告が発生する場合があります。
