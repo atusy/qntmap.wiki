@@ -19,7 +19,7 @@ QntMapのインストール・読み込みには `pacman` パッケージが便�
 install.packages("pacman")
 ```
 
-以下のコマンドにより、QntMap ( `qntmap` パッケージ) のインストールと読み込みを行います <sup name="a1">[1](#f1)</sup> 。
+以下のコマンドにより、QntMap ( `qntmap` パッケージ) のインストールと読み込みを行います。 <sup name="a1">[1](#f1)</sup> 
 
 ```r
 pacman::p_load("atusy/qntmap")
