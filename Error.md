@@ -6,7 +6,15 @@
 
 `.qnt/.cnd/elemw.cnd` がない場合は必要な情報を記載したファイルを手動で作成して下さい。
 
-<script src="https://gist.github.com/atusy/f1577b67b8874c9e915941c0725d0e22.js"></script>
+分析した元素の順番に応じて、行ごとに値と識別子をスペース区切りで入力します
+([例](https://gist.github.com/atusy/f1577b67b8874c9e915941c0725d0e22))。
+
+```
+6 BG+[mm]
+7 BG-[mm]
+10 Pk t
+5 BG t
+```
 
 # Error in mutate_impl(.data, dots) : Evaluation error: Unable to open file after 5 attempts (error 3)
 
