@@ -6,7 +6,7 @@
 
 `.qnt/.cnd/elemw.cnd` がない場合は必要な情報を記載したファイルを手動で作成して下さい。
 
-
+<script src="https://gist.github.com/atusy/f1577b67b8874c9e915941c0725d0e22.js"></script>
 
 # Error in mutate_impl(.data, dots) : Evaluation error: Unable to open file after 5 attempts (error 3)
 
