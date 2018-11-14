@@ -13,7 +13,8 @@ QntMapはまだv1未満で開発途上です。
 
 QntMapのインストール・読み込みには `pacman` パッケージが便利です。
 
-`pacman` パッケージをインストールするには下記のコマンドを実行します。
+`pacman` パッケージをインストールするには下記のコマンドを実行します。  
+macOSユーザーは先に [Mac App Store](https://itunes.apple.com/jp/app/xcode/id497799835?mt=12) から `Xcode` をインストールして下さい。
 
 ```r
 install.packages("pacman")
