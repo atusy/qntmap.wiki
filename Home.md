@@ -11,29 +11,11 @@ QntMapはまだv1未満で開発途上です。
 
 # QntMapのインストール・読み込み
 
-QntMapのインストール・読み込みには `pacman` パッケージが便利です。
-
-`pacman` パッケージをインストールするには下記のコマンドを実行します。  
-macOSユーザーは先に [Mac App Store](https://itunes.apple.com/jp/app/xcode/id497799835?mt=12) から `Xcode` をインストールして下さい。
+下記のコマンドを R のコンソールにコピー&ペーストしてください．
 
 ```r
-install.packages("pacman")
-```
-
-以下のコマンドにより、QntMap ( `qntmap` パッケージ) のインストールと読み込みを行います。 <sup name="a1">[1](#f1)</sup> 
-
-```r
-pacman::p_load("atusy/qntmap")
-```
-
-
-## 常に最新版を使いたい場合
-
-以下のコマンドを用います。
-[Changelog](https://atusy.github.io/qntmap/news/index.html) を注視して下さい。
-
-```r
-p_load_current_gh("atusy/qntmap")
+source("https://install-github.me/atusy/qntmap") # インストール
+library(qntmap) # 読み込み
 ```
 
 # とりあえず結果の欲しい方へ
