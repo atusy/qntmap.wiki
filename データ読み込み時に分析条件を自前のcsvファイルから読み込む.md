@@ -12,7 +12,7 @@ read_qnt("点分析データの保存されたディレクトリのパス", phas
 
 しかし機種依存により `.cnd/elemw.cnd` が存在しない場合や書式が異なる場合がある ([参考](https://github.com/atusy/qntmap/wiki/Error#error-in-filecon-r--cannot-open-the-connection))．
 
-そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい．
+そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい ([ダウンロード](https://raw.githubusercontent.com/atusy/qntmap/master/inst/extdata/minimal/conditions_qnt.csv))．
 Oxide は上から順に 1ルーチン目の1ch, 2ch, 3ch, ...; 2ルーチン目の1ch, 2ch, 3ch, ...といった順にすること．
 
 |Oxide |Element | Bg+ [mm]| Bg- [mm]| Peak [sec]| Bg [sec]|
@@ -40,7 +40,7 @@ read_qnt(
 ```
 
 しかし，機種依存により面分析データのファイル名や分析条件の書式が異なり，うまく読み込めない場合がある．
-そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい．
+そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい ([ダウンロード](https://raw.githubusercontent.com/atusy/qntmap/master/inst/extdata/minimal/conditions_xmap.csv))．
 
 注: Instrument, Dwell [msec], Probe current [A], Start X [mm], Start Y [mm], Step size [um], Steps X, Steps Y, dead time [ns]については一行目の値のみが参照される．
 
