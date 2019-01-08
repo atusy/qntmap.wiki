@@ -24,6 +24,7 @@ csv ファイルを例えば "conditions_qnt.csv" として保存しておくと
 
 ```R
 qnt <- read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
+# phase_list は適宜指定
 ```
 
 # 面分析データを読み込む
@@ -54,4 +55,5 @@ csv ファイルを例えば "conditions_xmap.csv" として保存しておく�
 
 ```R
 xmap <- read_xmap(conditions = "conditions_xmap.csv")
+# DT (dead time) は "conditions_xmap.csv" 中で指定
 ```
