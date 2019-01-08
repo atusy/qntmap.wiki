@@ -4,10 +4,10 @@
 
 ```R
 # 分析点のコメントを鉱物名として利用する場合
-read_qnt("点分析データの保存されたディレクトリのパス")
+qnt <- read_qnt(wd = "点分析データの保存されたディレクトリのパス")
 
 # 外部の csv ファイルから分析点の鉱物名を指定する場合
-read_qnt("点分析データの保存されたディレクトリのパス", phase_list = "csv ファイルのパス")
+qnt <- read_qnt(wd = "点分析データの保存されたディレクトリのパス", phase_list = "csv ファイルのパス")
 ```
 
 しかし機種依存により `.cnd/elemw.cnd` が存在しない場合や書式が異なる場合がある ([参考](https://github.com/atusy/qntmap/wiki/Error#error-in-filecon-r--cannot-open-the-connection))．
@@ -23,7 +23,7 @@ Oxide は上から順に 1ルーチン目の1ch, 2ch, 3ch, ...; 2ルーチン目
 csv ファイルを例えば "conditions_qnt.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，点分析データを読み込むことができる．
 
 ```R
-read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
+qnt <- read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
 ```
 
 # 面分析データを読み込む
@@ -33,8 +33,8 @@ read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
 
 ```R
 # 分析点のコメントを鉱物名として利用する場合
-read_qnt(
-  "面分析データの保存されたディレクトリのパス", # 例えば ".map/1"
+xmap <- read_xmap(
+  wd = "面分析データの保存されたディレクトリのパス", # 例えば ".map/1"
   DT = 0 # 不感時間 [ナノ秒]
 )
 ```
@@ -53,5 +53,5 @@ read_qnt(
 csv ファイルを例えば "conditions_xmap.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，面分析データを読み込むことができる．
 
 ```R
-read_xmap(conditions = "conditions_xmap.csv")
+xmap <- read_xmap(conditions = "conditions_xmap.csv")
 ```
