@@ -2,7 +2,7 @@
 
 多くの場合は以下のコマンドで済む．
 
-```{.r}
+```R
 # 分析点のコメントを鉱物名として利用する場合
 read_qnt("点分析データの保存されたディレクトリのパス")
 
@@ -22,7 +22,7 @@ Oxide は上から順に 1ルーチン目の1ch, 2ch, 3ch, ...; 2ルーチン目
 
 csv ファイルを例えば "conditions_qnt.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，点分析データを読み込むことができる．
 
-```{.r}
+```R
 read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
 ```
 
@@ -31,7 +31,7 @@ read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
 
 多くの場合は以下のコマンドで済む．
 
-```{.r}
+```R
 # 分析点のコメントを鉱物名として利用する場合
 read_qnt(
   "面分析データの保存されたディレクトリのパス", # 例えば ".map/1"
@@ -50,6 +50,6 @@ read_qnt(
 
 csv ファイルを例えば "conditions_xmap.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，面分析データを読み込むことができる．
 
-```{.r}
+```R
 read_xmap(conditions = "conditions_xmap.csv")
 ```
