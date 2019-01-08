@@ -42,11 +42,13 @@ read_qnt(
 しかし，機種依存により面分析データのファイル名や分析条件の書式が異なり，うまく読み込めない場合がある．
 そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい．
 
+注: Instrument, Dwell [msec], Probe current [A], Start X [mm], Start Y [mm], Step size [um], Steps X, Steps Y, dead time [ns]については一行目の値のみが参照される．
 
 |Element |File path        |Instrument | Dwell [msec]| Probe current [A]| Start X [mm]| Start Y [mm]| Step size [um]| Steps X| Steps Y| dead time [ns]|
 |:-------|:----------------|:----------|------------:|-----------------:|------------:|------------:|--------------:|-------:|-------:|--------------:|
 |Si      |.map/1/1_map.txt |JXA-DUMMY  |          100|             1e-07|            0|            0|              5|     100|     100|              0|
 |Mg      |.map/1/2_map.txt |           |             |                  |             |             |               |        |        |               |
+
 
 csv ファイルを例えば "conditions_xmap.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，面分析データを読み込むことができる．
 
