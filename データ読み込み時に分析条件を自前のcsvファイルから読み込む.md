@@ -10,7 +10,7 @@ read_qnt("点分析データの保存されたディレクトリのパス")
 read_qnt("点分析データの保存されたディレクトリのパス", phase_list = "csv ファイルのパス")
 ```
 
-しかし機種依存により，読み込みに必要な `.cnd/elemw.cnd` について存在しない場合や書式が異なる場合がある ([参考](https://github.com/atusy/qntmap/wiki/Error#error-in-filecon-r--cannot-open-the-connection))．
+しかし機種依存により `.cnd/elemw.cnd` が存在しない場合や書式が異なる場合がある ([参考](https://github.com/atusy/qntmap/wiki/Error#error-in-filecon-r--cannot-open-the-connection))．
 
 そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい．
 Oxide は上から順に 1ルーチン目の1ch, 2ch, 3ch, ...; 2ルーチン目の1ch, 2ch, 3ch, ...といった順にすること．
