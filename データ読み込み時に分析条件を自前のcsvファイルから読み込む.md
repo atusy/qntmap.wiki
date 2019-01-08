@@ -1,19 +1,16 @@
-
 # 点分析データを読み込む
 
-点分析に必要な以下のファイルの内，`.cnd/elemw.cnd` は機種依存で存在しない場合や書式が異なる場合がある ([参考](https://github.com/atusy/qntmap/wiki/Error#error-in-filecon-r--cannot-open-the-connection))．
+多くの場合は以下のコマンドで済む．
 
-  - .qnt/
-      - .cnd/elemw.cnd  
-      - bgm.qnt  
-      - bgp.qnt  
-      - elem.qnt  
-      - elint.qnt  
-      - mes.qnt  
-      - net.qnt  
-      - peak.qnt  
-      - stg.qnt  
-      - wt.qnt  
+```{.r}
+# 分析点のコメントを鉱物名として利用する場合
+read_qnt("点分析データの保存されたディレクトリのパス")
+
+# 外部の csv ファイルから分析点の鉱物名を指定する場合
+read_qnt("点分析データの保存されたディレクトリのパス", phase_list = "csv ファイルのパス")
+```
+
+しかし機種依存により，読み込みに必要な `.cnd/elemw.cnd` について存在しない場合や書式が異なる場合がある ([参考](https://github.com/atusy/qntmap/wiki/Error#error-in-filecon-r--cannot-open-the-connection))．
 
 そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい．
 Oxide は上から順に 1ルーチン目の1ch, 2ch, 3ch, ...; 2ルーチン目の1ch, 2ch, 3ch, ...といった順にすること．
@@ -23,7 +20,7 @@ Oxide は上から順に 1ルーチン目の1ch, 2ch, 3ch, ...; 2ルーチン目
 |SiO2  |Si      |        1|        1|         10|        5|
 |MgO   |Mg      |        1|        1|         10|        5|
 
-csv ファイルを例えば "conditions_qnt.csv" として保存しておくと，以下のコマンドにより，`.cnd/elemw.cnd` の機種依存性を回避した上で，点分析データを読み込むことができる．
+csv ファイルを例えば "conditions_qnt.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，点分析データを読み込むことができる．
 
 ```{.r}
 read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
@@ -31,10 +28,28 @@ read_qnt(wd = ".qnt", conditions = "conditions_qnt.csv")
 
 # 面分析データを読み込む
 
-以下のような表を csv 形式で作成する．
+
+多くの場合は以下のコマンドで済む．
+
+```{.r}
+# 分析点のコメントを鉱物名として利用する場合
+read_qnt(
+  "面分析データの保存されたディレクトリのパス", # 例えば ".map/1"
+  DT = 0 # 不感時間 [ナノ秒]
+)
+```
+
+しかし，機種依存により面分析データのファイル名や分析条件の書式が異なり，うまく読み込めない場合がある．
+そのような場合，以下のように分析条件を表形式に纏めた csv ファイルを用意しておくとよい．
 
 
 |Element |File path        |Instrument | Dwell [msec]| Probe current [A]| Start X [mm]| Start Y [mm]| Step size [um]| Steps X| Steps Y| dead time [ns]|
 |:-------|:----------------|:----------|------------:|-----------------:|------------:|------------:|--------------:|-------:|-------:|--------------:|
 |Si      |.map/1/1_map.txt |JXA-DUMMY  |          100|             1e-07|            0|            0|              5|     100|     100|              0|
 |Mg      |.map/1/2_map.txt |           |             |                  |             |             |               |        |        |               |
+
+csv ファイルを例えば "conditions_xmap.csv" として保存しておくと，以下のコマンドにより機種依存性を回避した上で，面分析データを読み込むことができる．
+
+```{.r}
+read_xmap(conditions = "conditions_xmap.csv")
+```
